@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://c.gzyabio.cn/sitemap.xml
